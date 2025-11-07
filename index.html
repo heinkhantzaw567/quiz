@@ -14,10 +14,11 @@
 
         <div id="start-screen" class="screen">
             <h2>Welcome to the Security Quiz!</h2>
-            <p>Test your knowledge with 50 random questions from 160 available.</p>
+            <p>Test your knowledge with random questions from 160 available.</p>
+            <div id="loading-status">Loading questions...</div>
             <label for="question-count">Number of questions:</label>
             <input type="number" id="question-count" min="1" max="160" value="50">
-            <button onclick="startQuiz()" class="btn-primary">Start Quiz</button>
+            <button onclick="startQuiz()" class="btn-primary" disabled>Loading...</button>
         </div>
 
         <div id="quiz-screen" class="screen hidden">

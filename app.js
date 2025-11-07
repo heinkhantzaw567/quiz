@@ -4,23 +4,43 @@ let answers = [];
 let currentQuestion = 0;
 let score = 0;
 let selectedAnswer = null;
+let questionsLoaded = false;
 
 // Load questions from CSV file
 async function loadQuestionsFromCSV() {
+    if (questionsLoaded) return;
+    
     try {
         const response = await fetch('questions.csv');
         const csvText = await response.text();
         
-        const lines = csvText.split('\n');
+        // Faster CSV parsing using split and regex
+        const lines = csvText.trim().split('\n');
         allQuestions = [];
         
-        // Skip header row
+        // Skip header row, parse data rows
         for (let i = 1; i < lines.length; i++) {
             const line = lines[i].trim();
             if (!line) continue;
             
-            // Parse CSV line (handling quoted fields)
-            const parts = parseCSVLine(line);
+            // Quick parse for standard CSV format
+            const parts = [];
+            let current = '';
+            let inQuotes = false;
+            
+            for (let j = 0; j < line.length; j++) {
+                const char = line[j];
+                if (char === '"') {
+                    inQuotes = !inQuotes;
+                } else if (char === ',' && !inQuotes) {
+                    parts.push(current);
+                    current = '';
+                } else {
+                    current += char;
+                }
+            }
+            parts.push(current);
+            
             if (parts.length >= 6) {
                 allQuestions.push({
                     question: parts[0],
@@ -30,50 +50,36 @@ async function loadQuestionsFromCSV() {
             }
         }
         
-        console.log(`Loaded ${allQuestions.length} questions`);
+        questionsLoaded = true;
+        console.log(`✓ Loaded ${allQuestions.length} questions`);
+        
+        // Enable start button
+        document.querySelector('.btn-primary').disabled = false;
+        
     } catch (error) {
         console.error('Error loading questions:', error);
-        alert('Failed to load questions. Please make sure questions.csv is in the same folder.');
+        alert('Failed to load questions. Please refresh the page.');
     }
-}
-
-// Simple CSV parser that handles quoted fields
-function parseCSVLine(line) {
-    const result = [];
-    let current = '';
-    let inQuotes = false;
-    
-    for (let i = 0; i < line.length; i++) {
-        const char = line[i];
-        
-        if (char === '"') {
-            inQuotes = !inQuotes;
-        } else if (char === ',' && !inQuotes) {
-            result.push(current.trim());
-            current = '';
-        } else {
-            current += char;
-        }
-    }
-    
-    result.push(current.trim());
-    return result;
 }
 
 async function startQuiz() {
     const count = parseInt(document.getElementById('question-count').value);
     
-    if (allQuestions.length === 0) {
-        alert('Questions not loaded yet. Please wait...');
+    if (!questionsLoaded || allQuestions.length === 0) {
+        alert('Questions are still loading. Please wait a moment...');
         return;
     }
     
-    // Shuffle and select questions
-    const shuffled = [...allQuestions].sort(() => Math.random() - 0.5);
+    // Fast shuffle using Fisher-Yates
+    const shuffled = [...allQuestions];
+    for (let i = shuffled.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+    }
+    
     const selected = shuffled.slice(0, Math.min(count, allQuestions.length));
     
-    questions = selected.map((q, index) => ({
-        id: index,
+    questions = selected.map(q => ({
         question: q.question,
         options: q.options
     }));
@@ -211,10 +217,18 @@ function restartQuiz() {
 // Allow Enter key to start quiz
 document.addEventListener('DOMContentLoaded', () => {
     // Load questions when page loads
-    loadQuestionsFromCSV();
+    const startButton = document.querySelector('#start-screen .btn-primary');
+    const loadingStatus = document.getElementById('loading-status');
+    
+    loadQuestionsFromCSV().then(() => {
+        startButton.disabled = false;
+        startButton.textContent = 'Start Quiz';
+        loadingStatus.textContent = `✓ ${allQuestions.length} questions ready!`;
+        loadingStatus.style.color = '#4caf50';
+    });
     
     document.getElementById('question-count').addEventListener('keypress', (e) => {
-        if (e.key === 'Enter') {
+        if (e.key === 'Enter' && questionsLoaded) {
             startQuiz();
         }
     });
