@@ -1,0 +1,161 @@
+Question,OptionA,OptionB,OptionC,OptionD,Answer
+Which of the following best defines the CIA Triad in computer security?,"Confidentiality, Integrity, Authentication","Confidentiality, Integrity, Availability","Control, Integrity, Authorization","Confidentiality, Information, Accountability",B
+Which aspect of the CIA triad ensures that information is not altered by unauthorized individuals?,Confidentiality,Integrity,Availability,Accountability,B
+"In computer security, Authorization refers to:",Identifying a user before granting access,Allowing only authenticated users to access resources,Encrypting user credentials,Monitoring system activity,B
+Which of the following is not one of the four major categories of threats?,Interception,Interruption,Fabrication,Exfiltration,D
+A worm that infects any reachable system online is an example of:,A natural threat,A targeted human threat,A random malicious threat,A benign threat,C
+A system weakness that may be exploited to cause harm is called a:,Threat,Control,Vulnerability,Risk,C
+Which of the following is an example of a physical control?,Encryption,Firewalls,Locks,Password policies,C
+Defense in Depth refers to:,Using encryption only,Employing multiple layers of security controls,Avoiding redundancy in controls,Implementing only procedural controls,B
+Which of the following is a technical control?,Security policies,Backup power supply,Cryptography,Human guards,C
+Which of the following actions corresponds to the control type Mitigation?,Preventing an attack from happening,Making attacks less damaging,Transferring risk to another party,Making the system less attractive to attackers,B
+The Single Loss Expectancy (SLE) is calculated by:,Asset Value × Annual Rate of Occurrence,Exposure Factor × Asset Value,Risk × Probability,Threat Likelihood × Vulnerability,B
+Which risk management strategy involves accepting the potential consequences without additional measures?,Risk Reduction,Risk Transfer,Risk Avoidance,Risk Acceptance,D
+The expected yearly cost of attacks is known as:,SLE,ALE,ROI,RTO,B
+The Method–Opportunity–Motive (MOM) model is used to:,Evaluate financial losses,Analyze the attacker’s profile and intent,Classify cryptographic algorithms,Develop access control lists,B
+Which principle suggests giving users only the access necessary to perform their duties?,Complete Mediation,Least Privilege,Open Design,Safe Defaults,B
+What is the primary goal of threat modeling in computer security?,To identify vulnerabilities after an attack,To predict and enumerate potential attacks before they occur,To assign responsibilities to security administrators,To develop encryption algorithms,B
+Which of the following is not a step in the threat modeling process?,Identifying potential adversaries,Mapping assets and entry points,Implementing all security patches,Evaluating attacker methods and motivations,C
+"In the context of threat modeling, the STRIDE framework helps in:",Prioritizing financial risks,Categorizing potential threats,Evaluating software performance,Assigning administrative privileges,B
+"In STRIDE, Repudiation refers to:",Preventing an attacker from gaining elevated privileges,Denying responsibility for an action,Falsifying system logs,Stealing confidential information,B
+Which STRIDE category corresponds to attacks that aim to overload system resources and make them unavailable?,Spoofing,Information Disclosure,Denial of Service,Escalation of Privilege,C
+"In the Method–Opportunity–Motive (MOM) model, which component focuses on the technical means available to the attacker?",Method,Opportunity,Motive,Impact,A
+"During security evaluation, penetration testing primarily focuses on:",Preventing all threats,Finding and exploiting vulnerabilities to test defenses,Creating security policies,Classifying risk levels,B
+Which of the following adversaries is most likely to have the highest funding and technical capability?,Script kiddie,Industrial espionage agent,Government cyberwarrior,Malicious insider,C
+The Open Design principle suggests that:,Security should rely on secret algorithms,System security should not depend on secrecy of design,Encryption keys must be embedded in the system,Only developers should understand system mechanisms,B
+Which security design principle focuses on ensuring users are aware of system actions and consequences?,Complete Mediation,Least Privilege,Principle of Least Surprise,Safe Defaults,C
+The principle of Complete Mediation implies that:,Every access to an object must be checked for authorization,"Once authenticated, users should have unrestricted access",Access should be verified only during login,Mediation should be avoided for performance reasons,A
+"According to the Defense in Depth principle, security is best achieved by:",Relying solely on one strong security measure,Layering multiple complementary controls,Limiting security measures to software only,Using the most expensive hardware,B
+The Least Surprise principle helps reduce security risk primarily by:,Limiting user actions,Making system behavior consistent and predictable,Randomizing system responses to attackers,Hiding system warnings from users,B
+The Weakest Link principle reminds designers that:,Security is determined by the most complex component,The overall security is only as strong as the most vulnerable part,Systems must focus only on software vulnerabilities,Hardware weaknesses are less important than software bugs,B
+The Least Privilege and Compartmentalization principles both aim to:,Reduce potential damage from compromised components,Simplify system design,Improve encryption speed,Allow shared user access to all resources,A
+A security policy primarily defines:,The mechanisms used to protect data,The rules and practices governing access and protection,The encryption algorithms used in the system,The software architecture of the system,B
+Which of the following aspects is not part of the CIA triad considered in a security policy?,Confidentiality,Integrity,Authenticity,Availability,C
+A formal security policy is typically expressed as:,A written document only,A set of access rules in natural language,A mathematical or state-based model,A set of administrative procedures,C
+"In the formal definition of a security policy, a system is secure when:",It prevents all possible state transitions,It can only transition between authorized states,It uses encryption at all levels,It isolates all unauthorized users,B
+The separation of duties principle in integrity policies helps to:,Improve confidentiality,Prevent one entity from completing a sensitive transaction alone,Increase system performance,Simplify access control rules,B
+A military (governmental) security policy mainly focuses on:,Integrity,Confidentiality,Availability,Hybrid access,B
+A commercial security policy primarily focuses on:,Availability,Confidentiality,Integrity,Usability,C
+The Chinese Wall Model is an example of a:,Confidentiality policy,Hybrid policy,Military policy,Availability policy,B
+Which of the following correctly describes the Bell–LaPadula model?,"No read down, no write up","No read up, no write down","Read anything, write nothing","Read only if authorized, write anytime",B
+The Biba Integrity Model enforces which principle?,"No read-up, no write-down","No read-down, no write-up",No cross-domain access,No duplicate access,A
+The main function of the Reference Monitor is to:,Detect malicious code,Record system logs,Enforce access control decisions,Encrypt sensitive files,C
+"In access control terminology, an object is:",A user accessing data,A resource being accessed,A process requesting access,A program enforcing policy,B
+Which of the following is not a type of access control mechanism?,Discretionary Access Control (DAC),Mandatory Access Control (MAC),Random Access Control (RAC),Role-Based Access Control (RBAC),C
+"In DAC, who determines access permissions?",The system,The administrator,The owner of the resource,The access matrix,C
+"In MAC, access control decisions are based on:",User preference,Security labels and clearances,Ownership rights,Access history,B
+"In RBAC, access is determined by:",User identity only,Roles assigned to users,File ownership,System privileges,B
+"In ORCON (Originator Controlled Access), control of information is determined by:",The current owner,The system administrator,The original creator,The highest-privileged user,C
+"The Access Matrix lists subjects and objects, and the entries indicate:",User credentials,Access rights,Encryption algorithms,Threat categories,B
+"In practice, access matrices are implemented using:",ACLs or Capability Lists,Encryption keys,Security automata,Log tables,A
+An Access Control List (ACL) stores access rights:,With users,With objects,In the kernel,With roles,B
+A Capability List stores access rights:,With subjects,With objects,In the database,In the network firewall,A
+A key security issue with capabilities is:,Their encryption strength,Their validity and propagation control,Their file format,Their operating system dependence,B
+The Bell–LaPadula Model is primarily designed to protect:,Confidentiality,Integrity,Availability,Non-repudiation,A
+The Clark–Wilson Model uses which mechanism to maintain data integrity?,Security clearances,Transactions and certification rules,Role-based encryption,Multi-level secrecy,B
+The Chinese Wall Model prevents:,Unauthorized writes,Conflicts of interest by restricting access between competing entities,Users from reading sensitive data,Database replication,B
+The main purpose of encryption is to:,Ensure data compression,Protect confidentiality and integrity of data,Improve network speed,Prevent data redundancy,B
+Which of the following breaks confidentiality?,Blocking a message,Intercepting a message,Modifying a message,Fabricating a message,B
+"In encryption terminology, plaintext refers to:",The scrambled message,The encryption algorithm,"The original, readable message",The secret key,C
+Cryptology is best defined as:,Cryptography + cryptanalysis,Cryptography + steganography,Cryptography + compression,Cryptography + hashing,A
+Which of the following statements correctly represents a secure cryptosystem?,D(E(P)) = P,E(D(P)) = C,E(P) = K,D(C) = K,A
+"In a keyed cryptosystem, the ciphertext depends on:","Plaintext, algorithm, and key",Only the plaintext,Only the key,The communication medium,A
+"According to Kerckhoffs’ Principle, a cryptosystem should remain secure even if:",The encryption algorithm is unknown,The attacker knows everything except the key,The key is public,The plaintext is random,B
+The process of identifying weaknesses or patterns in encrypted data to extract information is known as:,Cryptography,Cryptanalysis,Encoding,Hashing,B
+The work factor of an encryption scheme measures:,The number of users sharing the same key,The effort required to break the encryption,The computational speed of encryption,The number of encryption rounds,B
+In symmetric key encryption:,Different keys are used for encryption and decryption,The same key is used for both encryption and decryption,Only one key is used for multiple users,The encryption key is public,B
+The main challenge with symmetric encryption is:,The speed of computation,Key distribution and management,Algorithm complexity,Data redundancy,B
+In asymmetric (public-key) cryptography:,The same key is shared by all users,Two mathematically related keys are used,Encryption and decryption are identical,The algorithm is secret,B
+"If Alice wants only Bob to read her message, she should encrypt it using:",Her own private key,Bob’s public key,Bob’s private key,Her own public key,B
+The number of keys required for n users in symmetric encryption is:,n,n²,n(n – 1)/2,n + 1,C
+The Caesar cipher shifts letters by:,1 position,2 positions,3 positions,5 positions,C
+A cipher that replaces each letter with another according to a key is called a:,Transposition cipher,Substitution cipher,Product cipher,Stream cipher,B
+Transposition ciphers achieve security by:,Changing the letters themselves,Rearranging the order of letters,Substituting symbols,Hiding the key,B
+Which cipher combines multiple substitution and transposition steps?,Stream cipher,Product cipher,Block cipher,Caesar cipher,B
+"In frequency analysis attacks, unigram models are based on:",Common word pairs,Single-character frequencies,Double-character frequencies,Random distributions,B
+The Vigenère cipher improves on the Caesar cipher by:,Using a single key,Using multiple keys in sequence,Reversing the ciphertext,Ignoring letter frequency,B
+One-Time Pads are theoretically unbreakable because:,They use complex math,Each key is random and used only once,They rely on long ciphertexts,They are symmetric,B
+Stream ciphers encrypt:,One bit or byte at a time,Fixed-size blocks,Entire files,Hash functions,A
+Block ciphers encrypt:,Continuous data streams,Fixed-size groups of bits,One bit at a time,Random segments,B
+A major problem with stream ciphers is:,They cannot be used for small messages,Key synchronization errors cause incorrect decryption,They require long computation time,They use too much storage,B
+DES was broken mainly due to:,Weak mathematical design,Short key length (56 bits),Faulty implementation,Lack of diffusion,B
+AES uses a block size of:,64 bits,128 bits,192 bits,256 bits,B
+AES performs encryption using repeated rounds that include:,"Substitution, shifting, mixing, and key addition",Compression and expansion,Hashing and permutation,Rotation and diffusion,A
+AES keys can be of the following sizes:,"56, 112, 168 bits","64, 96, 128 bits","128, 192, 256 bits","256, 384, 512 bits",C
+DES is considered a:,Stream cipher,Block cipher,Hybrid cipher,Keyless cipher,B
+The cryptographic concepts of confusion and diffusion were introduced by:,Diffie and Hellman,Claude Shannon,Kerckhoffs,Rivest,B
+"In symmetric encryption, the encryption and decryption keys are:",Different,Randomly generated but unrelated,Identical,Publicly known,C
+"In public key encryption (PKE), key pairs are designed such that:",Both keys are identical,It’s infeasible to derive the private key from the public key,Both keys are shared among users,Both keys are random,B
+The total number of keys required for n users in symmetric encryption is:,n,n + 1,n(n – 1)/2,2n,C
+"In contrast, public key encryption requires approximately how many keys for n users?",n²,2n,n/2,3n,B
+Which of the following is not a popular public key algorithm?,RSA,Diffie-Hellman,DES,Elliptic Curve Cryptography,C
+RSA’s security relies on:,Hash collisions,Prime factorization difficulty,Key randomness,Repeated substitution,B
+"In RSA, the encryption and decryption process satisfy:",E(D(P)) ≠ P,E(P) = D(P),D(E(P)) = P,E(P) = P,C
+The public key in RSA typically includes:,"(p, q)","(n, e)","(n, d)","(e, d)",B
+"If the RSA encryption exponent is e, and φ(n) = (p–1)(q–1), d must satisfy:",e × d = φ(n),e × d ≡ 1 (mod φ(n)),e + d = φ(n),e = φ(n),B
+Which statement about PKE is true?,It is faster than symmetric encryption,"It uses exponentiation operations, which are computationally heavy",It requires key secrecy for both keys,It replaces the need for symmetric systems,B
+Encryption primarily protects against:,Active attacks,Passive attacks,Replay attacks,Denial of service,B
+Message Authentication Codes (MACs) require:,A public key,A shared secret key,A private key,No key at all,B
+Which of the following is a one-way function producing a fixed-length digest?,Ciphertext,Hash function,Symmetric key,Message authentication code,B
+Which property ensures that it is infeasible to find two messages with the same hash?,Pre-image resistance,Collision resistance,Diffusion,Entropy,B
+Which hash function produces a 160-bit digest?,MD5,SHA-1,HAVAL,SHA-512,B
+A message authentication code (MAC) differs from a hash in that:,MAC uses a key,MAC produces variable-length output,MAC can be inverted,MAC ensures anonymity,A
+Which method appends an authentication tag to the message for verification?,Parity check,Message Authentication,Diffie-Hellman,Public key encryption,B
+Message authentication protects against:,Passive eavesdropping,Unauthorized message modification,Hardware failure,Network congestion,B
+The parity bit technique can only detect:,Odd numbers of bit errors,Even numbers of bit errors,Message forgery,Hash collisions,A
+The major limitation of parity-based checks is that they:,Cannot detect single-bit errors,Cannot repair or locate bit errors,Are computationally intensive,Require encryption,B
+A cryptographic checksum provides:,Compression,Message integrity,Encryption,Key distribution,B
+A file checksum verification process involves:,Comparing the decrypted and re-encrypted checksum,Comparing keys,Matching symmetric ciphers,Counting bits,A
+"Keyed checksum algorithms (e.g., DES, AES in chaining mode) use:",Hash tables,XOR of encrypted blocks,Random padding,Prime number sequences,B
+"In keyless checksum systems, the lack of key means they ensure:",Integrity only,Authentication only,Both integrity and authentication,Confidentiality,A
+A digital signature ensures all of the following except:,Integrity,Authentication,Non-repudiation,Confidentiality,D
+The signature of a sender S on message M is created using:,S’s public key,S’s private key,Receiver’s private key,Receiver’s public key,B
+A signature is verified using:,Sender’s public key,Sender’s private key,Receiver’s private key,A hash key,A
+A valid digital signature is:,Reusable,Alterable,Unforgeable,Confidential,C
+A typical digital signature process involves encrypting the:,Plaintext message directly,Message digest with the sender’s private key,Ciphertext with the receiver’s public key,Hash with the receiver’s private key,B
+A trusted third party that validates public key ownership is called a:,Key broker,Certification Authority (CA),Secure server,Validation Node,B
+A digital certificate primarily serves to:,Encrypt messages directly,Bind a public key to an entity’s identity,Store private keys securely,Replace passwords in all systems,B
+A Public Key Infrastructure (PKI) provides:,Physical key management,"A framework for creating, distributing, and validating certificates",A method to generate session keys only,File encryption for all users,B
+The most critical element in PKI that verifies identities is the:,Registration Authority (RA),Certification Authority (CA),Cryptographic Service Provider,Key Recovery Agent,B
+A Certificate Authority (CA) is responsible for:,Managing network encryption,"Issuing, signing, and revoking digital certificates",Generating private keys for users,Handling SSL/TLS session keys,B
+A Registration Authority (RA) is used to:,Store certificates in directories,Authenticate and validate user identities before certificate issuance,Encrypt certificates,Create public/private key pairs,B
+A digital certificate typically contains all of the following except:,Subject name and public key,Issuer name and validity period,Private key of the owner,Signature of the issuing CA,C
+The digital certificate standard used widely on the internet is:,SSLv2,X.509,ISO/IEC 27002,SHA-3,B
+The Subject field in an X.509 certificate identifies:,The issuing authority,The entity the certificate belongs to,The root CA of the hierarchy,The encryption algorithm used,B
+The Issuer field in an X.509 certificate identifies:,The organization that created the certificate,The end user’s identity,The cryptographic algorithm,The serial number generator,A
+The Validity Period in a digital certificate defines:,How long the encryption key is stored,The time range during which the certificate is considered trusted,The key generation interval,The certificate’s hash function,B
+A Certificate Signing Request (CSR) contains:,The private key of the applicant,The applicant’s public key and identification information,The CA’s root key,Encrypted session tokens,B
+The CA verifies and signs a CSR using:,The applicant’s private key,The CA’s private key,The applicant’s public key,The RA’s symmetric key,B
+Certificate-based authentication works by:,Validating the certificate’s signature and public key,Checking only the password strength,Comparing hash digests of passwords,Re-encrypting the certificate content,A
+The Version field in an X.509 certificate indicates:,The cryptographic protocol used,The format and structure of the certificate,The key exchange algorithm,The network protocol in use,B
+The Serial Number in an X.509 certificate is used to:,Track revoked certificates in Certificate Revocation Lists (CRLs),Encrypt the public key,Identify encryption strength,Randomize key generation,A
+A program is considered secure if it enforces:,Authentication only,"Confidentiality, Integrity, and Availability (CIA)",Confidentiality and Authentication,Privacy and Encryption,B
+"From a programmer’s perspective, a program is secure if:",It passes all his tests,It runs quickly,It is open source,It has minimal dependencies,A
+The goal of program security is to:,Hide program flaws,Keep programs free from flaws and protect computing resources,Prevent program execution,Maximize performance,B
+Which of the following is a common challenge in program security?,Eliminating all syntax errors,Using insecure programs securely,Using only interpreted languages,Compiling code faster,B
+A flaw in a program refers to:,A syntax error,A security-related problem affecting CIA,An input validation issue only,A compiler warning,B
+A bug is best described as:,An intentionally inserted vulnerability,A mistake in interpreting a requirement or coding error,A runtime crash only,A design improvement,B
+A fault is defined as:,The external manifestation of a bug,"An internal mistake in code, data, or specifications",A missing system update,An intentional vulnerability,B
+Which of the following distinguishes faults from failures?,Faults occur externally; failures occur internally,"Faults are internal causes, failures are external manifestations",Failures can exist without faults,Faults only occur at runtime,B
+A failure occurs when:,The program crashes due to syntax errors,Actual behavior deviates from desired behavior,The developer misses a deadline,The compiler misinterprets the source code,B
+The “penetrate and patch” paradigm refers to:,Secure coding practices,Searching for faults and fixing them via small edits,Rewriting entire programs,Automated debugging,B
+Why can patching sometimes make systems worse?,It can introduce new faults or inconsistencies,It eliminates required functionality,It increases program performance too much,It always crashes the system,A
+A malicious flaw is one that:,Occurs due to user input,Is intentionally inserted to attack systems,Is caused by random hardware faults,Is related to input validation,B
+A targeted malicious flaw is designed to:,Attack all systems,Attack a specific system,Enhance program speed,Patch a known vulnerability,B
+A non-malicious intentional flaw is:,A deliberate but useful feature that can be exploited,A virus,A compiler bug,An unknown vulnerability,A
+Most security flaws are caused by:,Unintentional program errors,Malicious insider attacks,Hardware failures,Design reuse,A
+A validation error involves:,Missing permission or input checks,Incorrect algorithm design,Faulty encryption,Reused passwords,A
+A domain error involves:,Using a variable outside its allowable range,Running out of memory,Incorrect logging,File permission denial,A
+Serialization and aliasing problems occur when:,Program control flow affects data unexpectedly,Input values are duplicated,Security rules are violated intentionally,Data encryption fails,A
+A boundary condition violation refers to:,Logic errors caused by out-of-range values,Network boundary misconfigurations,Disk partition errors,Server timeout issues,A
+A buffer overflow occurs when:,A program copies data beyond its allocated memory,Memory is unused,Two processes share a buffer,Data is encrypted twice,A
+Buffer overflow is most common in:,Python,Java,C,SQL,C
+The C functions most notorious for buffer overflows are:,scanf and printf,strcpy and gets,malloc and free,strcat and strlen,B
+"From a security standpoint, buffer overflows are dangerous because:",They crash the program only,They can overwrite OS code and grant elevated privileges,They only affect application data,They reduce system performance,B
+"In a stack-based buffer overflow, overwriting the return address allows attackers to:",Redirect program control to injected code,Increase execution speed,Reduce memory usage,Encrypt stack frames,A
+The stack in a program typically stores:,Environment variables,Return addresses and local data,Executable code,File descriptors,B
+"When the buffer overflow overwrites OS code, the attacker can:",Force the OS to shut down,Execute arbitrary code with OS-level privileges,Bypass firewalls,Corrupt user interface components,B
+Buffer overflow attacks are especially dangerous because:,They cannot be detected,They allow direct execution of injected machine code,They only crash local systems,They can be fixed with reboots,B
+Incomplete mediation occurs when:,Input validation is incomplete or inconsistent,The server encrypts all inputs,Users provide valid data,The OS checks all permissions,A
+A common example of incomplete mediation on web applications is:,Users editing URLs to change transaction values,Using HTTPS for all requests,Data stored on encrypted disks,SSL certificate expiration,A
+The goal of input validation in web applications is to:,Simplify data collection,"Ensure inputs are meaningful, consistent, and well-formed",Speed up transactions,Encrypt user credentials,B
